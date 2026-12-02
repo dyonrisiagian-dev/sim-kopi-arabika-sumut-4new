@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "judul": "SIM-Kopi Arabika Sumatera Utara",
+    "tahun_rekap_kabupaten": 2023,
+    "catatan": "Angka rekap kabupaten mengikuti data yang disiapkan pada proyek. Rincian kecamatan perlu ditambahkan dari hasil sinkronisasi Neon dan diberi metadata tahun serta sumber masing-masing.",
+    "sumber": "BPS Sumatera Utara Dalam Angka 2025, tabel statistik kopi Arabika tahun 2023; rincian kecamatan mengikuti publikasi wilayah yang tersedia."
+  },
+  "data": [
+    {"kabupaten":"Tapanuli Utara","kecamatan":null,"level_data":"KABUPATEN","tahun":2023,"luas_total_ha":16548,"luas_tm_ha":12638,"produksi_ton":17593,"sumber_data":"BPS Sumatera Utara Dalam Angka 2025 (data 2023)"},
+    {"kabupaten":"Simalungun","kecamatan":null,"level_data":"KABUPATEN","tahun":2023,"luas_total_ha":8520,"luas_tm_ha":7144,"produksi_ton":11872,"sumber_data":"BPS Sumatera Utara Dalam Angka 2025 (data 2023)"},
+    {"kabupaten":"Humbang Hasundutan","kecamatan":null,"level_data":"KABUPATEN","tahun":2023,"luas_total_ha":12211,"luas_tm_ha":8015,"produksi_ton":10832,"sumber_data":"BPS Sumatera Utara Dalam Angka 2025 (data 2023)"},
+    {"kabupaten":"Dairi","kecamatan":null,"level_data":"KABUPATEN","tahun":2023,"luas_total_ha":12173,"luas_tm_ha":9336,"produksi_ton":10613,"sumber_data":"BPS Sumatera Utara Dalam Angka 2025 (data 2023)"},
+    {"kabupaten":"Karo","kecamatan":null,"level_data":"KABUPATEN","tahun":2023,"luas_total_ha":9262,"luas_tm_ha":6917,"produksi_ton":7723,"sumber_data":"BPS Sumatera Utara Dalam Angka 2025 (data 2023)"}
+  ]
+}
